@@ -1,0 +1,59 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rumah Selatan — Portofolio 3D Zaky Jundana</title>
+<meta name="description" content="Jelajahi dua rumah di Jagakarsa melalui tur kawasan, simulasi pembangunan, dan denah 3D interaktif karya Zaky Jundana.">
+<meta name="author" content="Zaky Jundana"><meta name="theme-color" content="#192c2a">
+<meta property="og:title" content="Rumah Selatan · Zaky Jundana"><meta property="og:type" content="website">
+<meta property="og:description" content="Dari jalan raya ke ruang keluarga. Tur arsitektur interaktif di Jagakarsa, Jakarta Selatan."><meta property="og:image" content="https://zakyjundana.github.io/rumah-selatan/assets/sore.webp">
+<meta property="og:url" content="https://zakyjundana.github.io/rumah-selatan/"><link rel="canonical" href="https://zakyjundana.github.io/rumah-selatan/"><link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a href="#beranda" class="brand" aria-label="Rumah Selatan"><svg viewBox="0 0 50 38" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 36V15L15 3l12 12v21M11 36V18l4-4 4 4v18M24 7l4-4 12 12v21M33 3l13 13v20M33 19v17"/></svg><span>SELATAN<small>JAGAKARSA</small></span></a>
+<nav><a href="#beranda">Beranda</a><a href="#tur">Tur 3D</a><a href="#denah">Denah</a><a href="#galeri">Galeri</a><a href="#lokasi">Lokasi</a></nav>
+<a class="btn gold work" href="#denah"><i data-i="floor"></i>Lihat denah</a><button class="mob" aria-label="Menu" aria-expanded="false"><i data-i="menu"></i></button></header>
+<main>
+<section id="beranda">
+<div class="landscape"><div class="scene"><img class="extension" alt="" src="assets/sore.webp"><img class="extension extdark" alt="" src="assets/malam.webp"><img class="tail" alt="" src="assets/sore.webp"><img class="tail darktail" alt="" src="assets/malam.webp"><img src="assets/sore.webp" alt="Ilustrasi dua rumah dengan balkon putih dan dinding abu-abu kebiruan" fetchpriority="high"><img id="dark" src="assets/malam.webp" alt="" decoding="async">
+<button class="pin a" data-unit="0" aria-label="Lihat denah rumah kiri"><i data-i="plus"></i><span>Rumah kiri</span></button>
+<button class="pin b" data-unit="1" aria-label="Lihat denah rumah kanan"><i data-i="plus"></i><span>Rumah kanan</span></button></div></div>
+<div class="pitch"><a href="#lokasi" class="address"><i data-i="pin"></i>Jagakarsa, Jakarta Selatan</a>
+<h1>Rumah Selatan</h1>
+<div class="price">Rp950 juta <small>per unit · simulasi</small></div>
+<div class="facts"><span><i data-i="floor"></i>2 lantai</span><span><i data-i="bed"></i>3 kamar tidur</span><span><i data-i="bath"></i>2 kamar mandi</span></div>
+<div class="actions"><a class="btn gold" href="#tur"><i data-i="cube"></i>Jelajahi 3D</a><button class="glass movie"><i data-i="play"></i>Lihat video</button></div></div>
+<div class="base"><a href="#tur" class="scroll"><i data-i="mouse"></i>Gulir untuk menjelajah</a>
+<div class="times"><button aria-pressed="true"><i data-i="sun"></i>Sore</button><button aria-pressed="false"><i data-i="moon"></i>Malam</button></div>
+<span class="credit">Ilustrasi fasad · Zaky Jundana</span></div>
+</section>
+<section id="tur" class="pad">
+<div class="intro"><div><div class="kicker">Tur interaktif</div><h2>Dari jalan raya ke rumah</h2></div><div class="tabs" id="modes"><button aria-pressed="true">Kawasan</button><button>Tur jalan</button><button>Proses bangun</button></div></div>
+<div class="stage" id="stage">
+<div id="viewport" tabindex="0" aria-label="Maket 3D. Geser untuk melihat sekitar. Gunakan tombol arah untuk mengubah pandangan."></div>
+<div id="markers"></div>
+<div class="controls"><button aria-label="Perbesar" id="zoomIn"><i data-i="plus"></i></button><button aria-label="Perkecil" id="zoomOut"><i data-i="minus"></i></button><button aria-label="Atur ulang kamera" id="reset"><i data-i="reset"></i></button><button aria-label="Layar penuh" id="full"><i data-i="expand"></i></button></div>
+<div class="hint"><i data-i="rotate"></i>Geser untuk melihat sekitar</div>
+<button id="returnMap" hidden>Kawasan</button><button id="openPlan" class="gold" hidden>Lihat denah</button><svg class="routeMini" hidden viewBox="0 0 124 94"><path d="M116 81H84V24H14" stroke="#c9cec7" stroke-width="6" fill="none" stroke-linejoin="round"/><path id="pathMini" d="M116 81H84V24H14" stroke="#be8e3c" stroke-width="5" fill="none" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/><text x="3" y="12">Rumah Selatan</text><text x="3" y="84">Lenteng Agung</text><circle cx="14" cy="24" r="5" fill="#293c35"/><circle id="walker" cx="116" cy="81" r="7" fill="#1c413e" stroke="white" stroke-width="2"/></svg><div class="deck"><div id="overview"><button class="gold" id="start"><i data-i="play"></i>Mulai dari jalan raya</button></div>
+<div id="timeline" hidden><div class="track"><button id="play" aria-label="Putar"></button><input type="range" min="0" max="1000" value="0" aria-label="Posisi simulasi"><span id="place"></span></div><div id="steps"></div></div></div>
+</div><p class="note" id="simnote"></p>
+</section>
+<section id="denah" class="pad"><div class="planinfo"><div class="kicker">Denah interaktif</div><h2>Ruang per lantai</h2><p>Pilih rumah dan lantai. Sentuh ruang di denah untuk melihat fungsinya.</p>
+<div class="tabs" id="units"><button>Rumah kiri</button><button>Rumah kanan</button></div>
+<div class="tabs" id="floors"><button>Lantai 1</button><button>Lantai 2</button></div>
+<div id="detail" aria-live="polite"></div>
+<div id="rooms"></div><button class="flat" id="original"><i data-i="expand"></i>Buka gambar kerja asli</button></div>
+<div class="paper"><div id="views" class="tabs"><button>Render</button><button>Putar 3D</button><button>Denah asli</button></div><div id="cut"><img id="still" alt="Denah 3D" draggable="false"><canvas hidden id="orbit" tabindex="0" aria-label="Geser atau gunakan tombol arah untuk memutar denah"></canvas><span id="focusRoom"></span><div id="orbitTools" hidden><button id="zoomRoom" aria-label="Perbesar ruang"><i data-i="plus"></i></button><button id="lessRoom" aria-label="Perkecil ruang"><i data-i="minus"></i></button><button id="resetRoom" aria-label="Kembalikan tampilan"><i data-i="reset"></i></button></div><button id="largeRender" aria-label="Perbesar render"><i data-i="expand"></i></button></div><div id="drawing" hidden><svg id="plan" viewBox="85 160 630 640" role="group" aria-label="Pilih ruangan di denah"></svg><div class="road">Sisi jalan</div></div><div id="whichRoom"></div><p id="viewerNote">Acuan denah Alternatif 1. Furnitur, tinggi dinding dan material merupakan ilustrasi.</p></div>
+</section>
+<section id="galeri" class="pad"><div class="intro"><div><div class="kicker">Galeri rancangan</div><h2>Eksplorasi fasad</h2></div><button class="outline movie"><i data-i="play"></i>Video renovasi</button></div>
+<div class="gallery"></div><p class="note">Dari bingkai balkon berwarna oker hingga putih, lima render ini memperlihatkan eksplorasi awal. Fasad di halaman utama mengikuti palet putih dan abu-abu kebiruan dalam video renovasi.</p></section>
+<section id="lokasi" class="pad"><div><div class="kicker">Lokasi</div><h2>Srengseng Sawah</h2><p>Jagakarsa, Jakarta Selatan</p><p class="route">Jl. Raya Lenteng Agung<br>Jl. SD<br>Gg. SD</p>
+<div class="actions"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&amp;query=Srengseng+Sawah+Jagakarsa+Jakarta+Selatan" target="_blank" rel="noopener"><i data-i="pin"></i>Lihat kawasan di Maps</a><a href="#tur" class="btn glass">Tur 3D</a></div></div>
+<div class="map"><svg viewBox="0 0 640 420" aria-label="Skema arah dari Jalan Raya Lenteng Agung menuju Jalan SD dan Gang SD" role="img">
+<rect width="640" height="420" fill="#e8e6df"/><path fill="#ccd9c3" d="M0 0H213L130 420H0ZM354 306l20-56 77 8-22 57Z"/>
+<g fill="none" stroke="#fff" stroke-width="9"><path d="M283 -20L180 450M158 0 75 420M310 0 196 420" stroke-width="20"/><path d="M210 270l133 30 330 39M340 301l37-123 13-75M256 87l346 68m-160 2 24-170M500 320l-3-190M570 430l50-395M390 104l104 10 96-49M222 236l136 9m-157 87 97 28-11 67"/></g>
+<path stroke="#a5a99d" fill="none" stroke-width="4" stroke-dasharray="2 3" d="M214 0 118 420"/>
+<path d="M185 399L216 272 341 300 368 206 393 209" fill="none" stroke="#ab7426" stroke-width="6" stroke-linejoin="round"/>
+<g font-size="15" fill="#343b35"><text x="19" y="184">Lingkar Utara UI</text><text transform="translate(240 234) rotate(-76)">Jl. Raya Lenteng Agung</text><text x="417" y="300">Jl. SD</text><text x="274" y="216">Gg. SD</text></g>
+<circle cx="393" cy="209" r="10" stroke="white" stroke-width="4" fill="#b97b26"/><rect x="320" y="147" width="148" height="40" fill="#172a27" rx="20"/><text x="394" y="172" font-size="16" fill="white" text-anchor="middle">Rumah Selatan</text></svg>
+<small>Ilustrasi kawasan</small></div></section>
+</main><footer><div><div class="kicker">Portofolio arsitektur interaktif</div><h2>Zaky Jundana</h2><p>Art direction, visualisasi 3D dan desain web.</p></div><a class="btn gold" href="https://zakyjundana.github.io/portofolio-zaky/">Lihat portofolio</a></footer>
+<dialog id="popup"><button class="close" aria-label="Tutup"><i data-i="close"></i></button><div id="inside"></div></dialog>
+<template id="film"><video controls playsinline preload="metadata" poster="assets/poster.jpg" src="assets/renovasi.mp4"></video><p>Dokumentasi renovasi · 18 detik<br><small>Rekaman sebelum dan sesudah renovasi.</small></p></template>
+<script type="module" src="app.js"></script></body></html>
